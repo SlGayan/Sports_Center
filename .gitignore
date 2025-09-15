@@ -1,0 +1,40 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE/editor settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Ignore OS-specific hidden files
+*.log
+*.bak
+*.tmp
+
+# Ignore Composer dependencies (if used)
+vendor/
+
+# Ignore Node.js dependencies (if any)
+node_modules/
+
+# Ignore environment & config files (security!)
+config/database.php
+.env
+
+# Ignore backup files
+backups/
+*.sql
+*.tar
+*.gz
+*.zip
+
+# Ignore cache/session files
+cache/
+sessions/
+
+# Ignore XAMPP specific files
+htdocs/error_log
+php_errors.log
